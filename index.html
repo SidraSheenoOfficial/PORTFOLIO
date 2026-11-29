@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sidra Sheeno — Professional Web Designer & Website Developer. Computer Science student at IBA University Sukkur based in Khairpur Mir's, Sindh, Pakistan.">
+  <meta name="keywords" content="Sidra Sheeno, Web Designer, Website Developer, UI/UX Designer, Frontend Developer, IBA University Sukkur, Khairpur Mirs, Sindh, Pakistan, Responsive Websites, E-commerce, Portfolio">
+  <meta name="author" content="Sidra Sheeno">
+  <title>Sidra Sheeno | Web Designer & Website Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Three.js r128 CDN for ambient 3D scene & particle background -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body data-theme="dark">
+
+  <!-- Custom Cyber Cursor -->
+  <div class="custom-cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Ambient Background Particle Canvas -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Glowing Radial Accents -->
+  <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom-right" aria-hidden="true"></div>
+  <div class="ambient-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo" aria-label="Sidra Sheeno Homepage">
+        <span class="logo-text"><span class="logo-first">Sidra</span> <span class="logo-second">Sheeno</span></span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Menu -->
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active-link"><i class="fa-solid fa-house-chimney nav-icon"></i> Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link"><i class="fa-regular fa-user nav-icon"></i> About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link"><i class="fa-solid fa-laptop-code nav-icon"></i> Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#services" class="nav-link"><i class="fa-solid fa-layer-group nav-icon"></i> Services</a>
+          </li>
+          <li class="nav-item">
+            <a href="#work" class="nav-link"><i class="fa-solid fa-shapes nav-icon"></i> My Work</a>
+          </li>
+          <li class="nav-item">
+            <a href="#resume" class="nav-link resume-trigger"><i class="fa-solid fa-file-invoice nav-icon"></i> Resume</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link"><i class="fa-regular fa-paper-plane nav-icon"></i> Contact</a>
+          </li>
+        </ul>
+
+        <!-- Mobile Drawer CTA Button -->
+        <div class="nav-menu-cta-wrap">
+          <a href="#contact" class="btn btn-sm btn-primary btn-block nav-menu-cta">
+            <span>Let's Talk</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Close Button -->
+        <button class="nav-close" id="nav-close" aria-label="Close navigation menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Backdrop Overlay -->
+      <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+      <!-- Nav Actions (Theme Switcher & Let's Talk CTA) -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">
+          <span>Let's Talk</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- ==================== HERO SECTION (WITH MULTI-DEVICE WEBSITE MOCKUPS) ==================== -->
+    <section class="section hero" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Hero Profile Picture Showcase (Top Landing Page) -->
+          <div class="hero-avatar-showcase">
+            <div class="hero-avatar-wrap">
+              <img src="sidra-sheeno.jpg" alt="Sidra Sheeno — Web Designer & Developer" class="hero-avatar-img">
+              <div class="hero-avatar-ring"></div>
+              <div class="hero-avatar-orbit-dot"></div>
+              <div class="hero-avatar-badge" title="Open for Client Projects">
+                <span class="hero-status-pulse"></span>
+                <span>Available</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Web Designer & Developer • BS CS @ IBA University Sukkur</span>
+          </div>
+
+          <h1 class="hero-title">
+            Creative Websites.<br>
+            <span class="text-gradient">Meaningful Digital Experiences.</span>
+          </h1>
+
+          <div class="hero-typewriter-wrapper">
+            <span class="typewriter-prefix">Crafting </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <p class="hero-intro">
+            I'm <strong>Sidra Sheeno</strong>, a passionate web designer and developer who enjoys turning ideas into beautiful, functional, and responsive websites.
+          </p>
+
+          <p class="hero-description">
+            From personal portfolios to business websites and e-commerce stores, I create digital experiences designed to make an impact.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#work" class="btn btn-primary btn-3d">
+              <i class="fa-solid fa-compass"></i>
+              <span>Explore My Work</span>
+            </a>
+            <button class="btn btn-secondary btn-3d resume-trigger" id="hero-resume-btn" aria-label="View Sidra Sheeno's Professional Resume">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>View Resume</span>
+            </button>
+            <a href="#contact" class="btn btn-ghost btn-3d">
+              <i class="fa-regular fa-comment-dots"></i>
+              <span>Let's Talk</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="social-label">Find me online:</span>
+            <div class="social-links">
+              <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile" title="GitHub: @SidraSheenoofficial">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/sidra-sheeno" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:contactsidrasheeno@gmail.com" class="social-link" aria-label="Send an Email" title="Email: contactsidrasheeno@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Multi-Device Website Mockup Showcase -->
+        <div class="hero-visual">
+          <div class="device-composition card-3d" data-tilt id="hero-device-stage">
+            <div class="card-glow-specular"></div>
+            
+            <!-- Desktop Browser Mockup -->
+            <div class="mockup-desktop">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="mockup-url-bar">
+                  <i class="fa-solid fa-lock"></i>
+                  <span>https://sidrasheeno.design/studio</span>
+                </div>
+                <div class="mockup-actions">
+                  <i class="fa-solid fa-minus"></i>
+                  <i class="fa-regular fa-square"></i>
+                </div>
+              </div>
+
+              <!-- Desktop Website Screen Preview -->
+              <div class="mockup-screen desktop-screen">
+                <div class="preview-navbar">
+                  <div class="preview-brand">Aura<span>Studios</span></div>
+                  <div class="preview-links">
+                    <span>Work</span>
+                    <span>Services</span>
+                    <span>Agency</span>
+                    <span class="preview-btn-sm">Start Project</span>
+                  </div>
+                </div>
+                <div class="preview-hero">
+                  <span class="preview-tag">Bespoke Web Design</span>
+                  <h3>Elevating Brands Through Digital Craftsmanship</h3>
+                  <p>Award-winning digital experiences designed for visionary businesses.</p>
+                  <div class="preview-cta-group">
+                    <span class="preview-btn-primary">View Portfolio</span>
+                    <span class="preview-btn-ghost">Our Process</span>
+                  </div>
+                </div>
+                <div class="preview-cards-row">
+                  <div class="preview-mini-card">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <h4>Creative Direction</h4>
+                  </div>
+                  <div class="preview-mini-card active">
+                    <i class="fa-solid fa-code"></i>
+                    <h4>Clean Code</h4>
+                  </div>
+                  <div class="preview-mini-card">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h4>100% Responsive</h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Tablet Mockup -->
+            <div class="mockup-tablet">
+              <div class="tablet-camera"></div>
+              <div class="mockup-screen tablet-screen">
+                <div class="tablet-nav">
+                  <span class="tablet-logo">Verdant</span>
+                  <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="tablet-banner">
+                  <span class="tablet-pill">Summer 2026</span>
+                  <h4>Curated Collection</h4>
+                  <span class="tablet-shop-btn">Shop Now</span>
+                </div>
+                <div class="tablet-grid">
+                  <div class="tablet-thumb thumb-1"></div>
+                  <div class="tablet-thumb thumb-2"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Smartphone / Mobile Mockup -->
+            <div class="mockup-mobile">
+              <div class="mobile-speaker"></div>
+              <div class="mockup-screen mobile-screen">
+                <div class="mobile-status-bar">
+                  <span>9:41</span>
+                  <div class="mobile-icons">
+                    <i class="fa-solid fa-wifi"></i>
+                    <i class="fa-solid fa-battery-full"></i>
+                  </div>
+                </div>
+                <div class="mobile-nav">
+                  <span class="mobile-logo">Sidra.Dev</span>
+                  <span class="mobile-badge-pill">Menu</span>
+                </div>
+                <div class="mobile-card">
+                  <span class="mobile-tag">Available</span>
+                  <h5>Need a Website?</h5>
+                  <p>Fast, sleek & responsive.</p>
+                  <span class="mobile-cta-btn">Let's Connect</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Feature Badges -->
+            <div class="floating-badge badge-top-right">
+              <i class="fa-solid fa-check-circle"></i>
+              <div>
+                <strong>100% Responsive</strong>
+                <span>Desktop, Tablet & Mobile</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <i class="fa-solid fa-palette"></i>
+              <div>
+                <strong>Modern UI/UX</strong>
+                <span>Figma to Production</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-regular fa-compass"></i> Discover My Passion</span>
+          <h2 class="section-title">Designing with Creativity, <span class="text-gradient">Developing with Purpose.</span></h2>
+          <p class="section-subtitle">Bridging aesthetic artistry, modern UI/UX design, and clean frontend engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Profile & Credential Card -->
+          <div class="about-image-column">
+            <div class="about-card-banner card-3d" data-tilt>
+              <div class="card-glow-specular"></div>
+              
+              <div class="avatar-placeholder">
+                <img src="sidra-sheeno.jpg" alt="Sidra Sheeno — Web Designer & Developer" class="avatar-img">
+                <div class="avatar-ring"></div>
+                <div class="avatar-orbit-dot"></div>
+              </div>
+
+              <h3 class="about-name">Sidra Sheeno</h3>
+              <p class="about-title-tag">Web Designer & Website Developer</p>
+              
+              <div class="about-education-pill">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>BS Computer Science — IBA University Sukkur</span>
+              </div>
+
+              <div class="about-location-pill" style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.82rem; color: var(--text-secondary); background: var(--bg-surface); border: 1px solid var(--border-color); padding: 0.35rem 0.95rem; border-radius: var(--radius-full); margin-bottom: 0.75rem;">
+                <i class="fa-solid fa-location-dot" style="color: var(--sea-green-400);"></i>
+                <span>Khairpur Mir's, Sindh, Pakistan</span>
+              </div>
+
+              <div class="about-status-pill">
+                <span class="pulse-indicator"></span>
+                <span>Open for Client Projects</span>
+              </div>
+
+              <div class="about-social-row">
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" aria-label="Sidra's GitHub" title="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/sidra-sheeno" target="_blank" rel="noopener noreferrer" aria-label="Sidra's LinkedIn" title="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:contactsidrasheeno@gmail.com" aria-label="Email Sidra" title="contactsidrasheeno@gmail.com">
+                  <i class="fa-solid fa-envelope"></i>
+                </a>
+              </div>
+
+              <div class="about-contact-btn-box" style="display: flex; flex-direction: column; gap: 0.65rem;">
+                <button class="btn btn-sm btn-primary btn-block resume-trigger" aria-label="Open Sidra Sheeno's Resume">
+                  <i class="fa-solid fa-file-pdf"></i>
+                  <span>View Professional Resume</span>
+                </button>
+                <a href="#contact" class="btn btn-sm btn-secondary btn-block">
+                  <i class="fa-regular fa-envelope"></i>
+                  <span>Get in Touch</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Narrative & 5 Highlight Pillars -->
+          <div class="about-text-column">
+            <h3 class="about-subheading">
+              Creating digital experiences that <span class="text-gradient">captivate users and drive results</span>.
+            </h3>
+            
+            <p class="about-text">
+              I am an undergraduate Computer Science student at <strong>IBA University Sukkur</strong> based in <strong>Khairpur Mir's, Sindh, Pakistan</strong> with a deep passion for website design, frontend development, and modern UI/UX design. I thrive on translating abstract ideas, brand identities, and business goals into clean, intuitive, and visually arresting websites.
+            </p>
+
+            <p class="about-text">
+              My approach blends the artistic discipline of digital design—visual hierarchy, typography, cohesive color theory, and wireframing—with solid software engineering practices. The result is websites that not only look modern on every device, but also load quickly, navigate effortlessly, and convert visitors into loyal clients.
+            </p>
+
+            <!-- 5 Core Highlight Pillars -->
+            <div class="pillars-container">
+              <h4 class="pillars-heading"><i class="fa-solid fa-sparkles"></i> Core Principles I Bring to Every Project:</h4>
+              <div class="pillars-grid">
+                
+                <div class="pillar-card card-3d" data-tilt>
+                  <div class="pillar-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
+                  </div>
+                  <div class="pillar-content">
+                    <h5>Creative Problem Solving</h5>
+                    <p>Turning design briefs and client challenges into elegant, purposeful visual solutions tailored to unique audiences.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-card card-3d" data-tilt>
+                  <div class="pillar-icon">
+                    <i class="fa-solid fa-palette"></i>
+                  </div>
+                  <div class="pillar-content">
+                    <h5>Modern Web Design</h5>
+                    <p>Contemporary aesthetics, crisp typography, generous whitespace, and engaging micro-interactions that leave lasting impressions.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-card card-3d" data-tilt>
+                  <div class="pillar-icon">
+                    <i class="fa-solid fa-fingerprint"></i>
+                  </div>
+                  <div class="pillar-content">
+                    <h5>User Experience (UI/UX)</h5>
+                    <p>Intuitive user flows, clear navigation hierarchies, and accessibility-first layouts that make exploring seamless.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-card card-3d" data-tilt>
+                  <div class="pillar-icon">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                  </div>
+                  <div class="pillar-content">
+                    <h5>Responsive Development</h5>
+                    <p>Pixel-perfect cross-device adaptation guaranteeing flawless usability from ultra-wide desktops to smartphones.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-card card-3d" data-tilt>
+                  <div class="pillar-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                  </div>
+                  <div class="pillar-content">
+                    <h5>Continuous Learning</h5>
+                    <p>Rooted in Computer Science fundamentals at IBA University Sukkur, continuously adopting industry best practices and modern tooling.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & EXPERTISE SECTION ==================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-code"></i> Technical & Creative Stack</span>
+          <h2 class="section-title">Skills & <span class="text-gradient">Expertise</span></h2>
+          <p class="section-subtitle">A curated collection of design methodologies, frontend languages, CMS platforms, and workflow tools I actively use.</p>
+        </div>
+
+        <!-- 5 Organized Skill Category Cards -->
+        <div class="skills-categories-grid">
+
+          <!-- Category 1: Website Design & UI/UX -->
+          <div class="skill-category-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="category-header">
+              <div class="category-icon-box">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <div>
+                <span class="category-number">01</span>
+                <h3 class="category-title">Website Design & UI/UX</h3>
+              </div>
+            </div>
+            <p class="category-desc">Crafting user-centric wireframes, aesthetic layouts, and interactive design systems before writing a single line of code.</p>
+            
+            <div class="skills-tag-cloud">
+              <span class="skill-pill"><i class="fa-solid fa-vector-square"></i> UI Design</span>
+              <span class="skill-pill"><i class="fa-solid fa-user-check"></i> UX Design</span>
+              <span class="skill-pill"><i class="fa-solid fa-mobile-screen"></i> Responsive Web Design</span>
+              <span class="skill-pill"><i class="fa-solid fa-rocket"></i> Landing Page Design</span>
+              <span class="skill-pill"><i class="fa-solid fa-arrows-rotate"></i> Website Redesign</span>
+              <span class="skill-pill"><i class="fa-solid fa-border-all"></i> Wireframing</span>
+              <span class="skill-pill"><i class="fa-solid fa-play"></i> Prototyping</span>
+              <span class="skill-pill"><i class="fa-brands fa-figma"></i> Figma</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Frontend Development -->
+          <div class="skill-category-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="category-header">
+              <div class="category-icon-box">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div>
+                <span class="category-number">02</span>
+                <h3 class="category-title">Frontend Development</h3>
+              </div>
+            </div>
+            <p class="category-desc">Building clean, semantic, and high-performance client-side code utilizing contemporary web standards.</p>
+            
+            <div class="skills-tag-cloud">
+              <span class="skill-pill"><i class="fa-brands fa-html5"></i> HTML5</span>
+              <span class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+              <span class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+              <span class="skill-pill"><i class="fa-brands fa-react"></i> React.js</span>
+              <span class="skill-pill"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+              <span class="skill-pill"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+            </div>
+          </div>
+
+          <!-- Category 3: CMS & Website Platforms -->
+          <div class="skill-category-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="category-header">
+              <div class="category-icon-box">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+              <div>
+                <span class="category-number">03</span>
+                <h3 class="category-title">CMS & Website Platforms</h3>
+              </div>
+            </div>
+            <p class="category-desc">Configuring user-friendly content management systems and e-commerce stores so clients can update content effortlessly.</p>
+            
+            <div class="skills-tag-cloud">
+              <span class="skill-pill"><i class="fa-brands fa-wordpress"></i> WordPress</span>
+              <span class="skill-pill"><i class="fa-brands fa-elementor"></i> Elementor</span>
+              <span class="skill-pill"><i class="fa-solid fa-cube"></i> Divi Builder</span>
+              <span class="skill-pill"><i class="fa-brands fa-shopify"></i> Shopify</span>
+              <span class="skill-pill"><i class="fa-solid fa-cart-shopping"></i> WooCommerce</span>
+              <span class="skill-pill"><i class="fa-brands fa-wix"></i> Wix</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Website Functionality -->
+          <div class="skill-category-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="category-header">
+              <div class="category-icon-box">
+                <i class="fa-solid fa-sliders"></i>
+              </div>
+              <div>
+                <span class="category-number">04</span>
+                <h3 class="category-title">Website Functionality</h3>
+              </div>
+            </div>
+            <p class="category-desc">Infusing static pages with dynamic logic, functional input validation, smooth transitions, and speed optimizations.</p>
+            
+            <div class="skills-tag-cloud">
+              <span class="skill-pill"><i class="fa-solid fa-table-columns"></i> Responsive Layouts</span>
+              <span class="skill-pill"><i class="fa-solid fa-bars"></i> Navigation Systems</span>
+              <span class="skill-pill"><i class="fa-solid fa-envelope-open-text"></i> Contact Forms</span>
+              <span class="skill-pill"><i class="fa-solid fa-wand-magic"></i> Interactive Elements</span>
+              <span class="skill-pill"><i class="fa-solid fa-network-wired"></i> API Integration</span>
+              <span class="skill-pill"><i class="fa-solid fa-gauge-high"></i> Website Optimization</span>
+            </div>
+          </div>
+
+          <!-- Category 5: Design & Development Tools -->
+          <div class="skill-category-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="category-header">
+              <div class="category-icon-box">
+                <i class="fa-solid fa-toolbox"></i>
+              </div>
+              <div>
+                <span class="category-number">05</span>
+                <h3 class="category-title">Design & Development Tools</h3>
+              </div>
+            </div>
+            <p class="category-desc">Professional development environments and collaborative tools that power efficient, reproducible workflows.</p>
+            
+            <div class="skills-tag-cloud">
+              <span class="skill-pill"><i class="fa-brands fa-figma"></i> Figma</span>
+              <span class="skill-pill"><i class="fa-solid fa-palette"></i> Canva</span>
+              <span class="skill-pill"><i class="fa-solid fa-terminal"></i> VS Code</span>
+              <span class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+              <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
+              <span class="skill-pill"><i class="fa-solid fa-robot"></i> Google Antigravity</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION (12 ATTRACTIVE SERVICE CARDS) ==================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-layer-group"></i> What I Offer</span>
+          <h2 class="section-title">Comprehensive Website <span class="text-gradient">Design & Development</span></h2>
+          <p class="section-subtitle">Tailored web design and frontend solutions crafted to help individuals, startups, and established organizations shine online.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- 1. Personal Portfolio Website Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-id-card-clip"></i></div>
+            <h3 class="service-title">Personal Portfolio Website Design</h3>
+            <p class="service-desc">Bespoke portfolios for developers, designers, photographers, and creatives looking to showcase their work with impact and land opportunities.</p>
+            <span class="service-badge">Portfolio</span>
+          </div>
+
+          <!-- 2. Business Website Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3 class="service-title">Business Website Design</h3>
+            <p class="service-desc">Professional online presence for small and medium enterprises. Service showcases, credibility builders, and customer conversion funnels.</p>
+            <span class="service-badge">Corporate</span>
+          </div>
+
+          <!-- 3. E-commerce Website Development -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <h3 class="service-title">E-commerce Website Development</h3>
+            <p class="service-desc">Engaging digital storefronts equipped with intuitive product catalogs, shopping carts, filters, and smooth checkout workflows.</p>
+            <span class="service-badge">E-commerce</span>
+          </div>
+
+          <!-- 4. Landing Page Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+            <h3 class="service-title">Landing Page Design</h3>
+            <p class="service-desc">High-converting single-page websites engineered for marketing campaigns, SaaS product launches, events, and lead acquisition.</p>
+            <span class="service-badge">Conversion</span>
+          </div>
+
+          <!-- 5. Corporate Website Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+            <h3 class="service-title">Corporate Website Design</h3>
+            <p class="service-desc">Sophisticated, multi-page architectures representing corporate identity, board profiles, investor relations, and career pages.</p>
+            <span class="service-badge">Enterprise</span>
+          </div>
+
+          <!-- 6. Educational Website Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-school"></i></div>
+            <h3 class="service-title">Educational Website Design</h3>
+            <p class="service-desc">Accessible, structured portals for academies, universities, student societies, tutoring centers, and online course providers.</p>
+            <span class="service-badge">Education</span>
+          </div>
+
+          <!-- 7. Blog & Content Website Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-newspaper"></i></div>
+            <h3 class="service-title">Blog & Content Website Design</h3>
+            <p class="service-desc">Clean, readable editorial layouts designed for writers, magazines, and content creators with optimized typography and social sharing.</p>
+            <span class="service-badge">Editorial</span>
+          </div>
+
+          <!-- 8. WordPress Website Development -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-brands fa-wordpress-simple"></i></div>
+            <h3 class="service-title">WordPress Website Development</h3>
+            <p class="service-desc">Custom WordPress theme builds using Elementor and Divi Builder, providing clients with an effortless dashboard to update text and media.</p>
+            <span class="service-badge">CMS</span>
+          </div>
+
+          <!-- 9. Shopify Store Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-brands fa-shopify"></i></div>
+            <h3 class="service-title">Shopify Store Design</h3>
+            <p class="service-desc">Customized Shopify store designs that align with brand aesthetics, optimize product pages, and maximize customer purchase intent.</p>
+            <span class="service-badge">Shopify</span>
+          </div>
+
+          <!-- 10. Website Redesign & Modernization -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+            <h3 class="service-title">Website Redesign & Modernization</h3>
+            <p class="service-desc">Revamping outdated websites with fresh color palettes, contemporary layouts, modern web typography, and responsive mobile support.</p>
+            <span class="service-badge">Modernization</span>
+          </div>
+
+          <!-- 11. Responsive Website Development -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3 class="service-title">Responsive Website Development</h3>
+            <p class="service-desc">Pixel-perfect frontend implementation ensuring smooth browsing experiences across mobile smartphones, tablets, laptops, and ultra-wide screens.</p>
+            <span class="service-badge">Frontend</span>
+          </div>
+
+          <!-- 12. UI/UX Design -->
+          <div class="service-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="service-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-desc">Interactive prototypes, wireframes, design tokens, and user journey mapping in Figma to test and validate ideas before development begins.</p>
+            <span class="service-badge">UI/UX</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO / FEATURED PROJECTS SECTION ==================== -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-shapes"></i> Selected Works</span>
+          <h2 class="section-title">Portfolio & <span class="text-gradient">Featured Websites</span></h2>
+          <p class="section-subtitle">A showcase of website design concepts and frontend templates across diverse industries. Each concept demonstrates layout creativity, typography, and responsive UX.</p>
+        </div>
+
+        <!-- Project Category Filter Buttons -->
+        <div class="project-filter-wrapper">
+          <div class="project-filters" id="project-filters">
+            <button class="filter-btn active" data-filter="all">
+              <i class="fa-solid fa-grid-2"></i> All Websites
+            </button>
+            <button class="filter-btn" data-filter="portfolio">
+              <i class="fa-solid fa-user"></i> Portfolio
+            </button>
+            <button class="filter-btn" data-filter="business">
+              <i class="fa-solid fa-briefcase"></i> Business
+            </button>
+            <button class="filter-btn" data-filter="ecommerce">
+              <i class="fa-solid fa-cart-shopping"></i> E-commerce
+            </button>
+            <button class="filter-btn" data-filter="education">
+              <i class="fa-solid fa-graduation-cap"></i> Education
+            </button>
+            <button class="filter-btn" data-filter="landing">
+              <i class="fa-solid fa-rocket"></i> Landing Pages
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-gallery-grid" id="projects-grid">
+
+          <!-- Project 1: Agency Website (Business) -->
+          <article class="project-card card-3d" data-category="business" data-tilt data-project-id="p1">
+            <div class="card-glow-specular"></div>
+            
+            <!-- Browser Mockup Window Preview -->
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://aura-studios.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-agency">
+                <div class="p-header-bar">
+                  <span class="p-brand">Aura<span>Studios</span></span>
+                  <span class="p-nav-pill">Agency</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Creative Agency</span>
+                  <h4>Crafting Digital Masterpieces</h4>
+                  <p>Award-winning website design for visionary brands.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-desktop"></i> Agency Website
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Agency Websites • Business</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">Aura Studios — Creative Agency Website</h3>
+              <p class="project-desc">A visually bold agency website concept featuring dark mode elegance, smooth micro-interactions, portfolio showcases, and client inquiry funnels.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3 / Flexbox</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Figma</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p1">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: E-commerce Website (E-commerce / Fashion) -->
+          <article class="project-card card-3d" data-category="ecommerce" data-tilt data-project-id="p2">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://verdant-lux.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-ecommerce">
+                <div class="p-header-bar">
+                  <span class="p-brand">Verdant<span>Lux</span></span>
+                  <span class="p-nav-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (2)</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Fashion & Apparel</span>
+                  <h4>Sustainable Modern Fashion</h4>
+                  <p>Clean grid layout with interactive lookbooks.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-shirt"></i> Fashion E-commerce
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">E-commerce • Fashion & Clothing</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">Verdant Lux — E-Commerce Fashion Store</h3>
+              <p class="project-desc">Modern e-commerce UI with product card hover previews, filtering drawer, responsive cart panel, and streamlined checkout experience.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">Shopify UI</span>
+                <span class="tech-badge">Tailwind CSS</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Responsive Grid</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p2">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Landing Pages (Landing / Business) -->
+          <article class="project-card card-3d" data-category="landing" data-tilt data-project-id="p3">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://apex-saas.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-saas">
+                <div class="p-header-bar">
+                  <span class="p-brand">Apex<span>Cloud</span></span>
+                  <span class="p-nav-pill">Free Trial</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">SaaS Landing Page</span>
+                  <h4>Automate Your Cloud Workflow</h4>
+                  <p>High-conversion landing page with live interactive charts.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-rocket"></i> Landing Page
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Landing Pages • SaaS Product</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">Apex Cloud — SaaS Product Landing Page</h3>
+              <p class="project-desc">High-converting tech landing page with hero device mockup, pricing toggle cards, feature walkthroughs, and FAQ accordions.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS Grid</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Figma</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p3">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Educational Websites (Education) -->
+          <article class="project-card card-3d" data-category="education" data-tilt data-project-id="p4">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://eduverse-academy.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-education">
+                <div class="p-header-bar">
+                  <span class="p-brand">Edu<span>Verse</span></span>
+                  <span class="p-nav-pill">Student Portal</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Academic Platform</span>
+                  <h4>Empowering University Students</h4>
+                  <p>Course catalog, departmental directories, and lecture access.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-graduation-cap"></i> Educational Portal
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Educational Websites • Academic</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">EduVerse — Academic & Research Portal</h3>
+              <p class="project-desc">A university-grade educational portal with structured course syllabi, faculty directories, interactive schedule calendar, and student resource hubs.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">Bootstrap 5</span>
+                <span class="tech-badge">UI/UX Design</span>
+                <span class="tech-badge">Accessible HTML</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p4">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Personal Portfolio Websites (Portfolio) -->
+          <article class="project-card card-3d" data-category="portfolio" data-tilt data-project-id="p5">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://novafolio.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-portfolio">
+                <div class="p-header-bar">
+                  <span class="p-brand">Nova<span>folio</span></span>
+                  <span class="p-nav-pill">Resume</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Creative Portfolio</span>
+                  <h4>Minimalist Developer Showcase</h4>
+                  <p>Dark sea-green aesthetic with smooth typography.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-user-astronaut"></i> Portfolio Website
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Personal Portfolio Websites • Creative</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">Novafolio — Minimalist Developer Portfolio</h3>
+              <p class="project-desc">A tailored portfolio architecture designed for engineers and creators, highlighting skills, project cases, experience timeline, and contact hooks.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS Variables</span>
+                <span class="tech-badge">Three.js</span>
+                <span class="tech-badge">Vanilla JS</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p5">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Restaurant Website (Business) -->
+          <article class="project-card card-3d" data-category="business" data-tilt data-project-id="p6">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://velvet-vine.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-restaurant">
+                <div class="p-header-bar">
+                  <span class="p-brand">Velvet<span>&Vine</span></span>
+                  <span class="p-nav-pill">Book Table</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Restaurant & Dining</span>
+                  <h4>Artisanal Culinary Experiences</h4>
+                  <p>Digital menu, chef specials, and reservation modal.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-utensils"></i> Restaurant Website
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Restaurant Websites • Hospitality</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">Velvet & Vine — Gourmet Restaurant Website</h3>
+              <p class="project-desc">Atmospheric hospitality website with interactive seasonal menu tabs, photo gallery, chef backstory, and table reservation booking system.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">WordPress / Divi</span>
+                <span class="tech-badge">Custom CSS</span>
+                <span class="tech-badge">Booking Form</span>
+                <span class="tech-badge">Mobile UI</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p6">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: Corporate Websites (Business) -->
+          <article class="project-card card-3d" data-category="business" data-tilt data-project-id="p7">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://strata-consulting.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-corporate">
+                <div class="p-header-bar">
+                  <span class="p-brand">Strata<span>Global</span></span>
+                  <span class="p-nav-pill">Client Portal</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Corporate Consulting</span>
+                  <h4>Strategic Business Growth</h4>
+                  <p>Corporate services, white papers, and global client case studies.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-briefcase"></i> Corporate Website
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Corporate Websites • Consulting</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">Strata Global — Corporate Consultancy Website</h3>
+              <p class="project-desc">A polished multi-page enterprise site with case study libraries, practice area breakdowns, leadership profiles, and corporate contact forms.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">WordPress / Elementor</span>
+                <span class="tech-badge">CSS Modules</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">SEO Optimization</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p7">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8: Blog & Magazine (Business / Landing) -->
+          <article class="project-card card-3d" data-category="landing" data-tilt data-project-id="p8">
+            <div class="card-glow-specular"></div>
+            
+            <div class="project-browser-frame">
+              <div class="browser-bar">
+                <div class="browser-dots">
+                  <span class="b-dot red"></span>
+                  <span class="b-dot yellow"></span>
+                  <span class="b-dot green"></span>
+                </div>
+                <div class="browser-address">https://chronicle-mag.demo</div>
+                <span class="preview-badge-status">Sample Concept</span>
+              </div>
+              <div class="browser-canvas-preview preview-magazine">
+                <div class="p-header-bar">
+                  <span class="p-brand">The<span>Chronicle</span></span>
+                  <span class="p-nav-pill">Subscribe</span>
+                </div>
+                <div class="p-body-content">
+                  <span class="p-mini-tag">Editorial & Tech</span>
+                  <h4>Thought-Provoking Stories</h4>
+                  <p>Typography-led editorial layout for discerning readers.</p>
+                </div>
+                <div class="p-badge-overlay">
+                  <i class="fa-solid fa-newspaper"></i> Blog & Magazine
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-category-row">
+                <span class="project-category-tag">Blog & Magazine Websites • Editorial</span>
+                <span class="sample-tag"><i class="fa-regular fa-bookmark"></i> Concept Showcase</span>
+              </div>
+              <h3 class="project-title">The Chronicle — Modern Editorial & Magazine</h3>
+              <p class="project-desc">Reader-first digital publication with clean typography, reading progress bar, newsletter subscribe forms, and category filtering.</p>
+              
+              <div class="project-tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS Grid Layout</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Figma</span>
+              </div>
+
+              <div class="project-card-actions">
+                <button class="btn btn-sm btn-primary project-modal-trigger" data-project-id="p8">
+                  <i class="fa-regular fa-eye"></i> View Live Mockup
+                </button>
+                <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MY DESIGN PROCESS SECTION ==================== -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-route"></i> Workflow & Methodology</span>
+          <h2 class="section-title">My 4-Step <span class="text-gradient">Design & Development Process</span></h2>
+          <p class="section-subtitle">A transparent, structured approach that turns ideas into high-performing, beautifully crafted websites.</p>
+        </div>
+
+        <div class="process-timeline-grid">
+          
+          <!-- Step 1 -->
+          <div class="process-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="process-step-header">
+              <span class="process-number">01</span>
+              <div class="process-icon-box"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            </div>
+            <h3 class="process-title">Discovery & Research</h3>
+            <p class="process-desc">
+              Understanding the website requirements, audience, and goals. Exploring competitors, identifying design aesthetics, and establishing technical constraints.
+            </p>
+            <div class="process-deliverables">
+              <span><i class="fa-solid fa-check"></i> Project Brief</span>
+              <span><i class="fa-solid fa-check"></i> Target Audience</span>
+              <span><i class="fa-solid fa-check"></i> Goal Definition</span>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="process-step-header">
+              <span class="process-number">02</span>
+              <div class="process-icon-box"><i class="fa-solid fa-pen-ruler"></i></div>
+            </div>
+            <h3 class="process-title">Planning & Design</h3>
+            <p class="process-desc">
+              Creating layouts, wireframes, and visual concepts. Mapping user journeys, defining typography and color palettes, and creating high-fidelity interactive prototypes in Figma.
+            </p>
+            <div class="process-deliverables">
+              <span><i class="fa-solid fa-check"></i> Wireframing</span>
+              <span><i class="fa-solid fa-check"></i> Figma Mockups</span>
+              <span><i class="fa-solid fa-check"></i> Design Systems</span>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="process-step-header">
+              <span class="process-number">03</span>
+              <div class="process-icon-box"><i class="fa-solid fa-code-merge"></i></div>
+            </div>
+            <h3 class="process-title">Development</h3>
+            <p class="process-desc">
+              Building responsive and functional websites. Writing clean, standards-compliant HTML, CSS, JavaScript, or configuring scalable CMS platforms (WordPress / Shopify).
+            </p>
+            <div class="process-deliverables">
+              <span><i class="fa-solid fa-check"></i> Clean Code</span>
+              <span><i class="fa-solid fa-check"></i> Responsive Layouts</span>
+              <span><i class="fa-solid fa-check"></i> CMS Integration</span>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-card card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <div class="process-step-header">
+              <span class="process-number">04</span>
+              <div class="process-icon-box"><i class="fa-solid fa-circle-check"></i></div>
+            </div>
+            <h3 class="process-title">Testing & Launch</h3>
+            <p class="process-desc">
+              Checking functionality, responsiveness, and final presentation. Auditing cross-browser rendering, form validation, performance scores, and deploying to production.
+            </p>
+            <div class="process-deliverables">
+              <span><i class="fa-solid fa-check"></i> Cross-Browser QA</span>
+              <span><i class="fa-solid fa-check"></i> Speed Optimization</span>
+              <span><i class="fa-solid fa-check"></i> Live Deployment</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY WORK WITH ME SECTION ==================== -->
+    <section class="section why-me" id="why-me">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-shield-halved"></i> Value & Commitment</span>
+          <h2 class="section-title">Why Work <span class="text-gradient">With Me?</span></h2>
+          <p class="section-subtitle">Dedicated to craftsmanship, transparent communication, and building websites that genuinely elevate your presence.</p>
+        </div>
+
+        <div class="why-grid">
+
+          <!-- 1. Creative Approach -->
+          <div class="why-card card-3d" data-tilt>
+            <div class="why-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3 class="why-title">Creative Approach</h3>
+            <p class="why-desc">I don't rely on cookie-cutter templates. Every website concept is conceived specifically to reflect your brand's unique character and visual identity.</p>
+          </div>
+
+          <!-- 2. Modern Designs -->
+          <div class="why-card card-3d" data-tilt>
+            <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+            <h3 class="why-title">Modern Designs</h3>
+            <p class="why-desc">Clean aesthetics, intentional whitespace, crisp typography, and tasteful sea-green accents that give your website a premium, contemporary feel.</p>
+          </div>
+
+          <!-- 3. Responsive Websites -->
+          <div class="why-card card-3d" data-tilt>
+            <div class="why-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3 class="why-title">Responsive Websites</h3>
+            <p class="why-desc">Rigorous multi-device testing ensures every page looks sharp and functions seamlessly on mobile phones, tablets, laptops, and 4K displays.</p>
+          </div>
+
+          <!-- 4. User-Friendly Interfaces -->
+          <div class="why-card card-3d" data-tilt>
+            <div class="why-icon"><i class="fa-solid fa-hand-pointer"></i></div>
+            <h3 class="why-title">User-Friendly Interfaces</h3>
+            <p class="why-desc">Built with the user top-of-mind: intuitive navigation, readable text sizes, prominent calls-to-action, and accessible structure.</p>
+          </div>
+
+          <!-- 5. Attention to Detail -->
+          <div class="why-card card-3d" data-tilt>
+            <div class="why-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3 class="why-title">Attention to Detail</h3>
+            <p class="why-desc">From micro-interactions and hover transitions to validated forms and semantic markup, I care about the small details that make a big difference.</p>
+          </div>
+
+          <!-- 6. Continuous Improvement -->
+          <div class="why-card card-3d" data-tilt>
+            <div class="why-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3 class="why-title">Continuous Improvement</h3>
+            <p class="why-desc">Backed by a rigorous Computer Science education at IBA University Sukkur, I stay ahead of emerging design trends, accessibility criteria, and modern web frameworks.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-regular fa-comments"></i> Start a Conversation</span>
+          <h2 class="section-title">Have a Website Idea? <span class="text-gradient">Let's Bring It to Life.</span></h2>
+          <p class="section-subtitle">Whether you need a new portfolio, business website, e-commerce store, or a complete redesign, I'm ready to collaborate.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Information Cards -->
+          <div class="contact-info-panel card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <h3 class="contact-info-title">Let's Connect</h3>
+            <p class="contact-info-desc">
+              Have a project in mind, a design inquiry, or a collaboration idea? Reach out through any of these channels:
+            </p>
+
+            <div class="contact-cards-list">
+              <!-- Item: Direct Email -->
+              <a href="mailto:contactsidrasheeno@gmail.com" class="contact-card contact-card-clickable" title="Send an Email">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">Direct Email</h4>
+                  <p class="contact-card-value">contactsidrasheeno@gmail.com</p>
+                </div>
+                <i class="fa-solid fa-paper-plane card-ext-arrow"></i>
+              </a>
+
+              <!-- Item: GitHub -->
+              <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-clickable" title="View GitHub Profile">
+                <div class="contact-icon">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">GitHub Profile</h4>
+                  <p class="contact-card-value">@SidraSheenoofficial</p>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square card-ext-arrow"></i>
+              </a>
+
+              <!-- Item: LinkedIn -->
+              <a href="https://linkedin.com/in/sidra-sheeno" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-clickable" title="Connect on LinkedIn">
+                <div class="contact-icon">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">LinkedIn Profile</h4>
+                  <p class="contact-card-value">linkedin.com/in/sidra-sheeno</p>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square card-ext-arrow"></i>
+              </a>
+
+              <!-- Item: Education -->
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">Education</h4>
+                  <p class="contact-card-value">IBA University Sukkur (BS CS)</p>
+                </div>
+              </div>
+
+              <!-- Item: Location -->
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">Location</h4>
+                  <p class="contact-card-value">Khairpur Mir's, Sindh, Pakistan</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-availability-box">
+              <span class="pulse-indicator"></span>
+              <div>
+                <strong>Current Status:</strong>
+                <span>Available for Website Design & Development Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-panel card-3d" data-tilt>
+            <div class="card-glow-specular"></div>
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-desc">Fill out the form below with your project details and I will get back to you promptly.</p>
+
+            <form class="contact-form" id="contact-form" action="https://formsubmit.co/contactsidrasheeno@gmail.com" method="POST" novalidate>
+              <!-- FormSubmit Configuration -->
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_subject" value="New Website Inquiry for Sidra Sheeno">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Your Name <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-user input-icon"></i>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required autocomplete="name">
+                  </div>
+                  <span class="form-error" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Your Email <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-envelope input-icon"></i>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="e.g. alex@example.com" required autocomplete="email">
+                  </div>
+                  <span class="form-error" id="email-error"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Project Type / Subject <span class="required">*</span></label>
+                <div class="input-wrapper select-wrapper">
+                  <i class="fa-solid fa-layer-group input-icon"></i>
+                  <select id="subject" name="subject" class="form-input form-select" required>
+                    <option value="" disabled selected>Select a website project category...</option>
+                    <option value="Personal Portfolio Website">Personal Portfolio Website Design</option>
+                    <option value="Business Website">Business Website Design</option>
+                    <option value="E-commerce Store">E-commerce Website Development</option>
+                    <option value="Landing Page">Landing Page Design</option>
+                    <option value="Corporate Website">Corporate Website Design</option>
+                    <option value="Educational Website">Educational Website Design</option>
+                    <option value="Website Redesign">Website Redesign & Modernization</option>
+                    <option value="UI/UX Prototyping">UI/UX Design & Prototyping</option>
+                    <option value="Other Inquiry">Other Inquiry / Collaboration</option>
+                  </select>
+                </div>
+                <span class="form-error" id="subject-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Project Details & Message <span class="required">*</span></label>
+                <div class="input-wrapper textarea-wrapper">
+                  <i class="fa-regular fa-comment-dots input-icon"></i>
+                  <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="Tell me about your website idea, required features, timeline, or goals..." required></textarea>
+                </div>
+                <span class="form-error" id="message-error"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-3d" id="submit-btn">
+                <i class="fa-regular fa-paper-plane btn-icon"></i>
+                <span class="btn-text">Send Message</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+
+              <p class="form-note">
+                <i class="fa-solid fa-lock"></i> Your information is kept strictly private. Direct email: <a href="mailto:contactsidrasheeno@gmail.com" class="note-link">contactsidrasheeno@gmail.com</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo"><span class="logo-first">Sidra</span> <span class="logo-second">Sheeno</span></a>
+          <p class="footer-title-badge">Web Designer & Website Developer</p>
+          <p class="footer-bio">
+            Undergraduate Computer Science student at IBA University Sukkur based in Khairpur Mir's, Sindh, Pakistan crafting modern, responsive, and user-centric websites.
+          </p>
+          <p class="footer-email-link">
+            <a href="mailto:contactsidrasheeno@gmail.com">
+              <i class="fa-solid fa-envelope"></i> contactsidrasheeno@gmail.com
+            </a>
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills & Expertise</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">My Work</a></li>
+            <li><a href="#resume" class="resume-trigger">Resume</a></li>
+            <li><a href="#process">Design Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social-section">
+          <h4 class="footer-heading">Connect With Me</h4>
+          <p class="footer-subtext">Let's discuss your next website project or collaboration.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-circle" title="GitHub: @SidraSheenoofficial">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/sidra-sheeno" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-circle" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:contactsidrasheeno@gmail.com" aria-label="Email Sidra" class="social-circle" title="Email Sidra">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year"></span> <strong>Sidra Sheeno</strong>. All rights reserved.
+        </p>
+        <p class="footer-badge-text">
+          <span class="sea-green-dot"></span> Web Design & Frontend Development Portfolio
+        </p>
+        <button class="back-to-top" id="back-to-top" aria-label="Back to Top" title="Back to Top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE PROJECT DETAILS MODAL ==================== -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-window card-3d">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Project Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-body" id="modal-body">
+        <!-- Injected dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PROFESSIONAL RESUME MODAL ==================== -->
+  <div class="modal-backdrop" id="resume-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-window resume-modal-window card-3d">
+      <button class="modal-close-btn" id="resume-modal-close" aria-label="Close Resume Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Resume Action Toolbar -->
+      <div class="resume-toolbar no-print">
+        <div class="resume-toolbar-meta">
+          <span class="resume-badge"><i class="fa-solid fa-circle-check"></i> Verified Professional Resume</span>
+          <span class="resume-updated">Sidra Sheeno • IBA University Sukkur</span>
+        </div>
+        <div class="resume-toolbar-actions">
+          <button class="btn btn-sm btn-primary" id="resume-print-btn" title="Print or Save as PDF">
+            <i class="fa-solid fa-print"></i>
+            <span>Print / Save PDF</span>
+          </button>
+          <a href="mailto:contactsidrasheeno@gmail.com?subject=Project%20Inquiry%20/%20Opportunity%20for%20Sidra%20Sheeno" class="btn btn-sm btn-secondary" title="Email Sidra">
+            <i class="fa-regular fa-paper-plane"></i>
+            <span>Hire Me</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Printable Resume Document Paper -->
+      <div class="resume-document" id="resume-document">
+        <!-- Header -->
+        <header class="resume-header">
+          <div class="resume-header-main">
+            <h1 class="resume-name">Sidra Sheeno</h1>
+            <p class="resume-title">Web Designer | Website Developer | Computer Science Student</p>
+            <p class="resume-tagline">Designing and developing modern, responsive, and visually engaging websites that combine creativity and technical precision.</p>
+          </div>
+          <div class="resume-contact-grid">
+            <div class="resume-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Khairpur Mir's, Sindh, Pakistan</span>
+            </div>
+            <div class="resume-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:contactsidrasheeno@gmail.com">contactsidrasheeno@gmail.com</a>
+            </div>
+            <div class="resume-contact-item">
+              <i class="fa-brands fa-github"></i>
+              <a href="https://github.com/SidraSheenoofficial" target="_blank" rel="noopener noreferrer">github.com/SidraSheenoofficial</a>
+            </div>
+            <div class="resume-contact-item">
+              <i class="fa-brands fa-linkedin"></i>
+              <a href="https://linkedin.com/in/sidra-sheeno" target="_blank" rel="noopener noreferrer">linkedin.com/in/sidra-sheeno</a>
+            </div>
+          </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section class="resume-section">
+          <h2 class="resume-section-title"><i class="fa-solid fa-user"></i> Professional Summary</h2>
+          <p class="resume-section-text">
+            Results-driven Web Designer and Frontend Developer pursuing a Bachelor of Science in Computer Science at IBA University Sukkur. Skilled in translating abstract concepts, user needs, and brand identities into high-performing, user-friendly, and responsive web experiences. Experienced in crafting bespoke portfolio websites, business architectures, e-commerce storefronts, and landing pages with Figma, HTML5, CSS3, JavaScript, React.js, WordPress, and Shopify.
+          </p>
+        </section>
+
+        <!-- Technical & Design Competencies -->
+        <section class="resume-section">
+          <h2 class="resume-section-title"><i class="fa-solid fa-layer-group"></i> Technical & Creative Skills</h2>
+          <div class="resume-skills-grid">
+            <div class="resume-skill-box">
+              <h3><i class="fa-solid fa-pen-nib"></i> Website Design & UI/UX</h3>
+              <p>UI Design, UX Research, Wireframing, High-Fidelity Prototyping (Figma), Responsive Web Design, Landing Page Architecture, Website Redesign, Modern Design Systems.</p>
+            </div>
+            <div class="resume-skill-box">
+              <h3><i class="fa-solid fa-code"></i> Frontend Development</h3>
+              <p>HTML5, CSS3 (Flexbox & CSS Grid), JavaScript (ES6+), React.js, Tailwind CSS, Bootstrap 5, Modern CSS Variables, Micro-Interactions, DOM Manipulation.</p>
+            </div>
+            <div class="resume-skill-box">
+              <h3><i class="fa-solid fa-cubes"></i> CMS & E-commerce</h3>
+              <p>WordPress (Elementor & Divi Builder), Shopify Store Design, WooCommerce, Wix, Product Catalog Setup, Theme Customization, CMS Content Management.</p>
+            </div>
+            <div class="resume-skill-box">
+              <h3><i class="fa-solid fa-sliders"></i> Functionality & Tools</h3>
+              <p>Responsive Layouts, Form Validation, REST API Integration, Cross-Browser Compatibility, Speed Optimization, VS Code, Git, GitHub, Google Antigravity.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section class="resume-section">
+          <h2 class="resume-section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+          <div class="resume-entry">
+            <div class="resume-entry-header">
+              <div>
+                <h3 class="resume-entry-title">Bachelor of Science in Computer Science (BS CS)</h3>
+                <p class="resume-entry-sub">IBA University Sukkur • Khairpur Mir's & Sukkur, Sindh, Pakistan</p>
+              </div>
+              <span class="resume-entry-date">2023 – Present</span>
+            </div>
+            <p class="resume-entry-desc">
+              <strong>Core Computational Coursework:</strong> Data Structures & Algorithms, Object-Oriented Programming (OOP), Database Systems, Web Technologies, Software Engineering Principles, Human-Computer Interaction (HCI), Computer Networks, Operating Systems.
+            </p>
+          </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section class="resume-section">
+          <h2 class="resume-section-title"><i class="fa-solid fa-shapes"></i> Selected Website Design Projects</h2>
+
+          <div class="resume-entry">
+            <div class="resume-entry-header">
+              <h3 class="resume-entry-title">Aura Studios — Creative Agency Website</h3>
+              <span class="resume-entry-date">HTML5, CSS3 Grid, JavaScript, Figma</span>
+            </div>
+            <ul class="resume-bullets">
+              <li>Designed and developed a premium creative agency website with dark mode aesthetics, typographic hierarchy, and responsive case-study showcases.</li>
+              <li>Engineered interactive portfolio filtering, lead generation inquiry workflows, and smooth CSS transitions.</li>
+            </ul>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-entry-header">
+              <h3 class="resume-entry-title">Verdant Lux — E-Commerce Fashion Store</h3>
+              <span class="resume-entry-date">Shopify UI, Tailwind CSS, JavaScript</span>
+            </div>
+            <ul class="resume-bullets">
+              <li>Architected an apparel digital storefront featuring interactive product cards, variant selectors, and a slide-out shopping cart drawer.</li>
+              <li>Ensured touch-friendly mobile layouts and optimized checkout wireframes to maximize purchase conversion.</li>
+            </ul>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-entry-header">
+              <h3 class="resume-entry-title">Apex Cloud — SaaS Product Landing Page</h3>
+              <span class="resume-entry-date">Modern CSS Grid, Vanilla JS, Figma</span>
+            </div>
+            <ul class="resume-bullets">
+              <li>Constructed a high-converting landing page with interactive billing cycle toggles, feature comparison tables, and validated contact forms.</li>
+              <li>Optimized assets to achieve sub-second load times and high Core Web Vitals scores.</li>
+            </ul>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-entry-header">
+              <h3 class="resume-entry-title">EduVerse Academy — Academic & Research Portal</h3>
+              <span class="resume-entry-date">React.js, Bootstrap 5, Accessible HTML5</span>
+            </div>
+            <ul class="resume-bullets">
+              <li>Developed an educational portal with organized departmental syllabi, faculty directories, and responsive student hubs.</li>
+              <li>Enforced WCAG accessibility compliance, screen-reader compatibility, and keyboard navigation.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Services -->
+        <section class="resume-section">
+          <h2 class="resume-section-title"><i class="fa-solid fa-briefcase"></i> Services & Solutions</h2>
+          <div class="resume-tags-list">
+            <span class="resume-tag">Personal Portfolio Website Design</span>
+            <span class="resume-tag">Business & Corporate Websites</span>
+            <span class="resume-tag">E-commerce & Shopify Store Design</span>
+            <span class="resume-tag">High-Converting Landing Pages</span>
+            <span class="resume-tag">Website Redesign & Modernization</span>
+            <span class="resume-tag">UI/UX Wireframing & Prototyping</span>
+          </div>
+        </section>
+
+        <!-- Languages -->
+        <section class="resume-section">
+          <h2 class="resume-section-title"><i class="fa-solid fa-language"></i> Languages</h2>
+          <p class="resume-section-text">
+            <strong>English</strong> (Professional Working Proficiency) • <strong>Sindhi</strong> (Native) • <strong>Urdu</strong> (Fluent)
+          </p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
